@@ -1,1 +1,1 @@
-![](file:///C:/Users/adyog/Desktop/yula.JPG)
+![](https://github.com/AYogore/Quake-Yula_Manor/blob/main/yula.JPG)
