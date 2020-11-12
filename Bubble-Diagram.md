@@ -1,0 +1,1 @@
+![Bubble Diagram of Area and transitions](https://github.com/AYogore/Quake-Yula_Manor/blob/main/bubble.jpg)
