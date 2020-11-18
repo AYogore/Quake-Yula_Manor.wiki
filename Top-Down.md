@@ -1,1 +1,1 @@
-![](https://github.com/AYogore/Quake-Yula_Manor/blob/main/LobbyHub.jpg)
+![LobbyHub topdown map](https://github.com/AYogore/Quake-Yula_Manor/blob/main/LobbyHub.JPG)![](https://github.com/AYogore/Quake-Yula_Manor/blob/main/LobbyHub.jpg)
