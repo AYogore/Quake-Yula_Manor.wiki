@@ -1,4 +1,4 @@
-* How many Quake units tall and wide is your player?
+> * How many Quake units tall and wide is your player?
 * 4, all my units are on grid 8, so technically 32 pix. will use grid 8 for all
 *
 * How many Quake units for your narrowest path you want to use?
