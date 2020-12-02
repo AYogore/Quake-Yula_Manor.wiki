@@ -25,17 +25,16 @@
 
 * What is the max angle of a ramp you want to use?
 > 45 is the highest angle I wanna go that looks natural and climbable
-*
+
 * How tall are ceilings in a basic hallway / room?
-*
-*
+12 units for basic room
 * How tall are ceilings in a confined hallway / small room?
 >6 unit box for confined hall
-*
+
 * How long is a short hallway / small room?
-*
-*
+>16
+
 * How long is a long hallway / big room?
-*
-*
+>32
+
 * video here
