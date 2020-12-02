@@ -27,7 +27,8 @@
 > 45 is the highest angle I wanna go that looks natural and climbable
 
 * How tall are ceilings in a basic hallway / room?
-12 units for basic room
+>12 units for basic room
+
 * How tall are ceilings in a confined hallway / small room?
 >6 unit box for confined hall
 
