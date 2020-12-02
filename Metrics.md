@@ -3,28 +3,28 @@
 
 * How many Quake units for your narrowest path you want to use?
 > 2, too account for human error as we can go one, but hard to control horizontally
-*
+
 * How wide is the standard path?
-* 32 units
-*
+>  32 units
+
 * How wide are doorways?
-* 8 for singles, 16 for doubles
-*
+> 8 for singles, 16 for doubles
+
 * What is the height and width of standard cover?
-*
-*
+
+
 * How tall is a standard jump up?
-*4 is standard, 5 being the max
-*
+> 4 is standard, 5 being the max
+
 * How far is a standard jump forward (should feel natural and easy)
-*
+> 
 * How far is a difficult jump forward (used sparingly or never)
-*
+> 
 * How tall is your stair step height?
-*only time I go down to grid 16, 2 in, 1 up so around 4 pixels in, 2 pixels up
-*
+> only time I go down to grid 16, 2 in, 1 up so around 4 pixels in, 2 pixels up
+
 * What is the max angle of a ramp you want to use?
-*45 is the highest angle I wanna go that looks natural and climbable
+> 45 is the highest angle I wanna go that looks natural and climbable
 *
 * How tall are ceilings in a basic hallway / room?
 *
