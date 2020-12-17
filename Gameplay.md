@@ -5,4 +5,4 @@ A highlight is my grand library which has a lot of interactable objects changing
 
 Youtube link:
 https://youtu.be/KTvlfS14F_A
-![](https://github.com/AYogore/Quake-Yula_Manor/commit/041697eb6d9f1250156d5c5d2b8e3f5e3c0c961f)
+![](https://github.com/AYogore/Quake-Yula_Manor/blob/main/video.JPG)
